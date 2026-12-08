@@ -1,0 +1,22 @@
+import {strict as assert} from 'node:assert';
+import {readFile,readdir,stat} from 'node:fs/promises';
+const root=new URL('../',import.meta.url);
+const source=async p=>readFile(new URL(p,root),'utf8');
+const [main,ui,css,html]=await Promise.all(['src/main.js','src/lighting/ui.js','styles/main.css','index.html'].map(source));
+assert.match(main,/function connectedViewTransition\(/);
+assert.match(main,/document\.startViewTransition\(\(\)=>setPage\(to\)\)/);
+assert.match(main,/function paintStudioFirstFrame\(/);
+assert.match(main,/await enterStudio\(originCard,entryBounds,entrySrc\)/);
+assert.match(main,/await new Promise\(resolve=>requestAnimationFrame\(resolve\)\)/);
+assert.ok(!main.includes('setPage(\'studio\');\n if(entryBounds'), 'avoid replacing screen before connecting animation');
+assert.match(main,/translate3d\(-68vw,0,0\)'\,opacity:1}\]\,830/);
+assert.match(css,/::view-transition-group\(studio-preview\)/);
+assert.match(css,/::view-transition-group\(space-choice\)/);
+assert.match(css,/::view-transition-group\(stable-header\)/);
+assert.match(css,/\.design-photo img\{display:block;position:static/);
+assert.match(ui,/assets\/lamps\/catalog\/\$\{a\.id\}\.webp/);
+assert.match(html,/id="gallery-view"/);
+const previews=await readdir(new URL('assets/lamps/catalog/',root));
+assert.equal(previews.filter(n=>n.endsWith('.webp')).length,64);
+for(const name of previews){const info=await stat(new URL(`assets/lamps/catalog/${name}`,root));assert.ok(info.size>250,`empty preview: ${name}`);}
+console.log('OK V9.1 — shared page/room transitions, first-frame continuity, stationary header, 64 centered lamp previews, responsive gallery');

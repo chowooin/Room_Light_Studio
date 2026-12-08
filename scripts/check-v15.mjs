@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {readFile,stat} from 'node:fs/promises';
+const html=await readFile(new URL('../index.html',import.meta.url),'utf8');
+const css=await readFile(new URL('../styles/main.css',import.meta.url),'utf8');
+assert.equal((html.match(/class="wall-fixture fixture-/g)||[]).length,6);
+assert.ok(!html.includes('class="gallery-rail"'));
+assert.ok(!html.includes('class="exhibit-plinth"'));
+assert.match(html,/<span>ROOM<\/span><span>LIGHT<\/span><span>STUDIO<\/span>/);
+for(let i=1;i<=6;i++)assert.ok((await stat(new URL(`../assets/gallery/wall-lamp-${i}.webp`,import.meta.url))).size>0);
+assert.match(css,/#space-types\.space-types,#gallery-view\.collection-view\{background:#fff!important/);
+console.log('OK V15 — editorial title, six separate fixture images, no rails or plinths, opaque white selector surfaces');

@@ -1,0 +1,626 @@
+{
+  "B01": [
+    {
+      "id": "desk-1",
+      "kind": "desk",
+      "label": "창가 책상"
+    },
+    {
+      "id": "shelf-1",
+      "kind": "shelf",
+      "label": "책장"
+    },
+    {
+      "id": "bed-1",
+      "kind": "bed",
+      "label": "슈퍼싱글 침대"
+    },
+    {
+      "id": "rug-1",
+      "kind": "rug",
+      "label": "러그"
+    },
+    {
+      "id": "wardrobe-1",
+      "kind": "wardrobe",
+      "label": "미닫이 옷장"
+    },
+    {
+      "id": "nightstand-1",
+      "kind": "nightstand",
+      "label": "협탁"
+    },
+    {
+      "id": "plant-1",
+      "kind": "plant",
+      "label": "식물"
+    },
+    {
+      "id": "wallDisplay-1",
+      "kind": "wallDisplay",
+      "label": "벽 선반"
+    },
+    {
+      "id": "plant-2",
+      "kind": "plant",
+      "label": "식물"
+    }
+  ],
+  "B02": [
+    {
+      "id": "bed-1",
+      "kind": "bed",
+      "label": "더블침대"
+    },
+    {
+      "id": "nightstand-1",
+      "kind": "nightstand",
+      "label": "협탁"
+    },
+    {
+      "id": "nightstand-2",
+      "kind": "nightstand",
+      "label": "협탁"
+    },
+    {
+      "id": "desk-1",
+      "kind": "desk",
+      "label": "측면 책상"
+    },
+    {
+      "id": "wardrobe-1",
+      "kind": "wardrobe",
+      "label": "옷장"
+    },
+    {
+      "id": "rug-1",
+      "kind": "rug",
+      "label": "러그"
+    },
+    {
+      "id": "plant-1",
+      "kind": "plant",
+      "label": "식물"
+    },
+    {
+      "id": "wallDisplay-1",
+      "kind": "wallDisplay",
+      "label": "벽 선반"
+    },
+    {
+      "id": "wallDisplay-2",
+      "kind": "wallDisplay",
+      "label": "벽 선반"
+    },
+    {
+      "id": "wallArt-1",
+      "kind": "wallArt",
+      "label": "벽 액자"
+    }
+  ],
+  "B03": [
+    {
+      "id": "bed-1",
+      "kind": "bed",
+      "label": "가로 더블침대"
+    },
+    {
+      "id": "shelf-1",
+      "kind": "shelf",
+      "label": "왼쪽 책장"
+    },
+    {
+      "id": "cabinet-1",
+      "kind": "cabinet",
+      "label": "수납장"
+    },
+    {
+      "id": "desk-1",
+      "kind": "desk",
+      "label": "오른쪽 책상"
+    },
+    {
+      "id": "rug-1",
+      "kind": "rug",
+      "label": "러그"
+    },
+    {
+      "id": "nightstand-1",
+      "kind": "nightstand",
+      "label": "협탁"
+    },
+    {
+      "id": "wallDisplay-1",
+      "kind": "wallDisplay",
+      "label": "벽 선반"
+    },
+    {
+      "id": "plant-1",
+      "kind": "plant",
+      "label": "식물"
+    },
+    {
+      "id": "wallArt-1",
+      "kind": "wallArt",
+      "label": "벽 액자"
+    }
+  ],
+  "B04": [
+    {
+      "id": "desk-1",
+      "kind": "desk",
+      "label": "창가 책상"
+    },
+    {
+      "id": "bed-1",
+      "kind": "bed",
+      "label": "우측 침대"
+    },
+    {
+      "id": "shelf-1",
+      "kind": "shelf",
+      "label": "왼쪽 책장"
+    },
+    {
+      "id": "cabinet-1",
+      "kind": "cabinet",
+      "label": "왼쪽 하단 수납"
+    },
+    {
+      "id": "cabinet-2",
+      "kind": "cabinet",
+      "label": "하단 수납"
+    },
+    {
+      "id": "rug-1",
+      "kind": "rug",
+      "label": "러그"
+    },
+    {
+      "id": "wallDisplay-1",
+      "kind": "wallDisplay",
+      "label": "벽 선반"
+    },
+    {
+      "id": "plant-1",
+      "kind": "plant",
+      "label": "식물"
+    }
+  ],
+  "B05": [
+    {
+      "id": "bed-1",
+      "kind": "bed",
+      "label": "가로 더블침대"
+    },
+    {
+      "id": "wardrobe-1",
+      "kind": "wardrobe",
+      "label": "옷장"
+    },
+    {
+      "id": "nightstand-1",
+      "kind": "nightstand",
+      "label": "협탁"
+    },
+    {
+      "id": "armchair-1",
+      "kind": "armchair",
+      "label": "안락의자"
+    },
+    {
+      "id": "coffeeTable-1",
+      "kind": "coffeeTable",
+      "label": "테이블"
+    },
+    {
+      "id": "desk-1",
+      "kind": "desk",
+      "label": "하단 작업대"
+    },
+    {
+      "id": "shelf-1",
+      "kind": "shelf",
+      "label": "작은 책장"
+    },
+    {
+      "id": "rug-1",
+      "kind": "rug",
+      "label": "러그"
+    },
+    {
+      "id": "wallDisplay-1",
+      "kind": "wallDisplay",
+      "label": "벽 선반"
+    },
+    {
+      "id": "ottoman-1",
+      "kind": "ottoman",
+      "label": "오토만"
+    },
+    {
+      "id": "wallArt-1",
+      "kind": "wallArt",
+      "label": "벽 액자"
+    }
+  ],
+  "B06": [
+    {
+      "id": "desk-1",
+      "kind": "desk",
+      "label": "상단 책상"
+    },
+    {
+      "id": "desk-2",
+      "kind": "desk",
+      "label": "ㄱ자 보조 책상"
+    },
+    {
+      "id": "bed-1",
+      "kind": "bed",
+      "label": "가로 슈퍼싱글"
+    },
+    {
+      "id": "shelf-1",
+      "kind": "shelf",
+      "label": "오른쪽 책장"
+    },
+    {
+      "id": "cabinet-1",
+      "kind": "cabinet",
+      "label": "왼쪽 수납"
+    },
+    {
+      "id": "rug-1",
+      "kind": "rug",
+      "label": "러그"
+    },
+    {
+      "id": "wallDisplay-1",
+      "kind": "wallDisplay",
+      "label": "벽 선반"
+    },
+    {
+      "id": "plant-1",
+      "kind": "plant",
+      "label": "식물"
+    }
+  ],
+  "L01": [
+    {
+      "id": "rug-1",
+      "kind": "rug",
+      "label": "러그"
+    },
+    {
+      "id": "sofa-1",
+      "kind": "sofa",
+      "label": "대형 소파"
+    },
+    {
+      "id": "tvConsole-1",
+      "kind": "tvConsole",
+      "label": "TV"
+    },
+    {
+      "id": "coffeeTable-1",
+      "kind": "coffeeTable",
+      "label": "테이블"
+    },
+    {
+      "id": "plant-1",
+      "kind": "plant",
+      "label": "식물"
+    },
+    {
+      "id": "plant-2",
+      "kind": "plant",
+      "label": "식물"
+    },
+    {
+      "id": "lampFloor-1",
+      "kind": "lampFloor",
+      "label": "플로어 램프"
+    },
+    {
+      "id": "sofa-2",
+      "kind": "sofa",
+      "label": "L자 확장 좌석"
+    },
+    {
+      "id": "plant-3",
+      "kind": "plant",
+      "label": "식물"
+    },
+    {
+      "id": "sideTable-1",
+      "kind": "sideTable",
+      "label": "사이드 테이블"
+    },
+    {
+      "id": "wallArt-1",
+      "kind": "wallArt",
+      "label": "벽 액자"
+    }
+  ],
+  "L02": [
+    {
+      "id": "rug-1",
+      "kind": "rug",
+      "label": "러그"
+    },
+    {
+      "id": "sofa-1",
+      "kind": "sofa",
+      "label": "L 소파 긴 변"
+    },
+    {
+      "id": "sofa-2",
+      "kind": "sofa",
+      "label": "L 소파 짧은 변"
+    },
+    {
+      "id": "tvConsole-1",
+      "kind": "tvConsole",
+      "label": "TV"
+    },
+    {
+      "id": "coffeeTable-1",
+      "kind": "coffeeTable",
+      "label": "테이블"
+    },
+    {
+      "id": "plant-1",
+      "kind": "plant",
+      "label": "식물"
+    },
+    {
+      "id": "sofa-3",
+      "kind": "sofa",
+      "label": "ㄷ자 확장 좌석"
+    },
+    {
+      "id": "plant-2",
+      "kind": "plant",
+      "label": "식물"
+    },
+    {
+      "id": "ottoman-1",
+      "kind": "ottoman",
+      "label": "오토만"
+    }
+  ],
+  "L03": [
+    {
+      "id": "rug-1",
+      "kind": "rug",
+      "label": "러그"
+    },
+    {
+      "id": "sofa-1",
+      "kind": "sofa",
+      "label": "상단 소파"
+    },
+    {
+      "id": "sofa-2",
+      "kind": "sofa",
+      "label": "하단 소파"
+    },
+    {
+      "id": "tvConsole-1",
+      "kind": "tvConsole",
+      "label": "TV"
+    },
+    {
+      "id": "coffeeTable-1",
+      "kind": "coffeeTable",
+      "label": "테이블"
+    },
+    {
+      "id": "lampFloor-1",
+      "kind": "lampFloor",
+      "label": "플로어 램프"
+    },
+    {
+      "id": "plant-1",
+      "kind": "plant",
+      "label": "식물"
+    },
+    {
+      "id": "shelf-1",
+      "kind": "shelf",
+      "label": "거실 벽면 책장"
+    },
+    {
+      "id": "plant-2",
+      "kind": "plant",
+      "label": "식물"
+    },
+    {
+      "id": "ottoman-1",
+      "kind": "ottoman",
+      "label": "오토만"
+    }
+  ],
+  "L04": [
+    {
+      "id": "rug-1",
+      "kind": "rug",
+      "label": "러그"
+    },
+    {
+      "id": "sofa-1",
+      "kind": "sofa",
+      "label": "대형 소파"
+    },
+    {
+      "id": "armchair-1",
+      "kind": "armchair",
+      "label": "상단 안락의자"
+    },
+    {
+      "id": "armchair-2",
+      "kind": "armchair",
+      "label": "하단 안락의자"
+    },
+    {
+      "id": "tvConsole-1",
+      "kind": "tvConsole",
+      "label": "TV"
+    },
+    {
+      "id": "coffeeTable-1",
+      "kind": "coffeeTable",
+      "label": "테이블"
+    },
+    {
+      "id": "plant-1",
+      "kind": "plant",
+      "label": "식물"
+    },
+    {
+      "id": "lampFloor-1",
+      "kind": "lampFloor",
+      "label": "플로어 램프"
+    },
+    {
+      "id": "sofa-2",
+      "kind": "sofa",
+      "label": "소파 긴 의자"
+    },
+    {
+      "id": "plant-2",
+      "kind": "plant",
+      "label": "식물"
+    },
+    {
+      "id": "sideTable-1",
+      "kind": "sideTable",
+      "label": "사이드 테이블"
+    },
+    {
+      "id": "wallArt-1",
+      "kind": "wallArt",
+      "label": "벽 액자"
+    }
+  ],
+  "L05": [
+    {
+      "id": "rug-1",
+      "kind": "rug",
+      "label": "러그"
+    },
+    {
+      "id": "sofa-1",
+      "kind": "sofa",
+      "label": "대형 소파"
+    },
+    {
+      "id": "tvConsole-1",
+      "kind": "tvConsole",
+      "label": "TV"
+    },
+    {
+      "id": "coffeeTable-1",
+      "kind": "coffeeTable",
+      "label": "테이블"
+    },
+    {
+      "id": "coffeeTable-2",
+      "kind": "coffeeTable",
+      "label": "2인 식탁"
+    },
+    {
+      "id": "diningChair-1",
+      "kind": "diningChair",
+      "label": "식탁 의자"
+    },
+    {
+      "id": "diningChair-2",
+      "kind": "diningChair",
+      "label": "식탁 의자"
+    },
+    {
+      "id": "cabinet-1",
+      "kind": "cabinet",
+      "label": "수납장"
+    },
+    {
+      "id": "plant-1",
+      "kind": "plant",
+      "label": "식물"
+    },
+    {
+      "id": "sofa-2",
+      "kind": "sofa",
+      "label": "거실 L자 확장 좌석"
+    },
+    {
+      "id": "plant-2",
+      "kind": "plant",
+      "label": "식물"
+    },
+    {
+      "id": "ottoman-1",
+      "kind": "ottoman",
+      "label": "오토만"
+    }
+  ],
+  "L06": [
+    {
+      "id": "rug-1",
+      "kind": "rug",
+      "label": "러그"
+    },
+    {
+      "id": "sofa-1",
+      "kind": "sofa",
+      "label": "대형 소파"
+    },
+    {
+      "id": "armchair-1",
+      "kind": "armchair",
+      "label": "독서 안락의자"
+    },
+    {
+      "id": "shelf-1",
+      "kind": "shelf",
+      "label": "벽 책장"
+    },
+    {
+      "id": "tvConsole-1",
+      "kind": "tvConsole",
+      "label": "TV"
+    },
+    {
+      "id": "coffeeTable-1",
+      "kind": "coffeeTable",
+      "label": "테이블"
+    },
+    {
+      "id": "plant-1",
+      "kind": "plant",
+      "label": "식물"
+    },
+    {
+      "id": "lampFloor-1",
+      "kind": "lampFloor",
+      "label": "플로어 램프"
+    },
+    {
+      "id": "plant-2",
+      "kind": "plant",
+      "label": "식물"
+    },
+    {
+      "id": "ottoman-1",
+      "kind": "ottoman",
+      "label": "오토만"
+    },
+    {
+      "id": "wallDisplay-1",
+      "kind": "wallDisplay",
+      "label": "벽 선반"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "room-light-studio",
+  "private": true,
+  "version": "17.0.0",
+  "type": "module",
+  "description": "Room Light Studio — interactive WebGL interior lighting simulator",
+  "scripts": {
+    "dev": "node server.mjs",
+    "check": "node scripts/check.mjs && node scripts/check-editor.mjs && node scripts/check-upgrade.mjs && node scripts/check-lamps.mjs && node scripts/check-v6.mjs && node scripts/check-lighting.mjs && node scripts/check-photometry.mjs && node scripts/check-proposal.mjs && node scripts/check-experience.mjs && node scripts/check-editorial-ui.mjs && node scripts/check-v77.mjs && node scripts/check-v10.mjs && node scripts/check-v13.mjs && node scripts/check-v15.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node server.mjs dist"
+  }
+}

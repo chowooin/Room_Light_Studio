@@ -1,0 +1,18 @@
+import {strict as assert} from 'node:assert';
+import {readFile,stat} from 'node:fs/promises';
+const read = file=>readFile(new URL('../'+file,import.meta.url),'utf8');
+const [html,css,js]=await Promise.all(['index.html','styles/main.css','src/main.js'].map(read));
+assert.match(html, /class="switch-caption"[^>]*>LIGHT CONTROL/);
+assert.match(html, /class="switch-control-row"/);
+assert.match(html, /class="switch-led" aria-hidden="true"/);
+assert.ok(!html.includes('switch-backplate')&&!html.includes('switch-card'),'switch must remain standalone');
+assert.match(css, /V11\.2 \/ REFINED LIGHTING INTRO/);
+assert.match(css, /#landing\.is-lit \.switch-led/);
+assert.match(css, /#landing \.hero-wording h1\{\s*font-size:clamp\(42px,5\.15vw,86px\)/);
+assert.match(css, /#landing\.is-lit \.hero-copy::before\{opacity:1/);
+assert.match(css, /#landing\.landing-switch::after/);
+assert.match(css, /@media\(max-width:690px\)/);
+assert.match(js, /function setLandingLit\(/);
+assert.ok(js.includes("translate:'0 -165px'")&&js.includes("translate:'-160px 0'"),'original directional scene flow preserved');
+assert.ok((await stat(new URL('../assets/intro_plaster_grain.png',import.meta.url))).size>0,'plaster grain asset');
+console.log('OK V11.2 — standalone switch, LED, softly textured wall, stronger pendant wash, larger title and preserved directional transition');

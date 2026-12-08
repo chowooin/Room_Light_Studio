@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Room Light Studio — 64 Lamps Prototype Audit</title>
+<link rel="stylesheet" href="/styles/lamp-lab.css"/>
+</head><body>
+<header class="lab-top"><a href="/" class="back">← 12개 공간으로 돌아가기</a><div class="lab-brand">ROOM LIGHT <strong>STUDIO</strong> <span>LIGHT DESIGN LAB / 05.3</span></div></header>
+<main class="lab-shell">
+ <section class="lab-intro"><div><span class="overline">64 ORIGINAL WEBGL PROTOTYPES</span><h1>실제 조명 64종,<br>직접 모델링해 비교하기.</h1><p>기존 12개 공간은 그대로 보존됩니다. 이 화면은 64종의 조명 외형을 직접 제작·렌더링하고 채택 여부를 비교하기 위한 <b>독립 조명 모델 실험실</b>입니다. 실제 조명 광학 시뮬레이션과 80~90% 수치 검증은 별도 단계입니다.</p></div><div class="stats" id="stats"></div></section>
+ <section class="lab-toolbar"><div class="choice" id="categories"><button data-category="all" class="selected">전체</button><button data-category="table">테이블</button><button data-category="floor">플로어</button><button data-category="desk">데스크</button><button data-category="wall">벽</button></div><div class="choice" id="verdicts"><button data-verdict="all" class="selected">전체 판정</button><button data-verdict="candidate">유망</button><button data-verdict="review">보완</button><button data-verdict="exclude">제외</button></div></section>
+ <div class="lab-main">
+  <section class="catalog-pane"><div class="pane-heading"><strong>디자인 시제품 목록</strong><span id="count"></span></div><div class="tiles" id="tiles"></div></section>
+  <section class="preview-pane"><div class="preview-head"><span id="badge">모델 선정</span><span id="partCount">—</span></div><div class="canvas-wrap"><canvas id="lamp-canvas" width="660" height="610"></canvas><div class="canvas-help">드래그: 카메라 회전 · 스크롤: 확대</div></div><div class="preview-copy"><span class="eyebrow" id="brand"></span><h2 id="model-title">—</h2><div id="judge" class="judge"></div><p id="rationale"></p><div class="preview-actions"><a id="reference" href="#" target="_blank" rel="noopener noreferrer">이케아 공식 사이트에서 제품 찾기 ↗</a><button id="reset-view">기본 각도</button></div><p class="disclaimer">실물과의 유사도(%)는 측정하지 않았습니다. ‘형태 재현 유망’은 실루엣을 자체 제작한 1차 후보 판정이며, 공식 사진과 정면·측면 비교 후 최종 확정해야 합니다. 각 조명에 연결된 발광부는 <b>시각적 발광 표현</b>으로, 최종 광량·그림자 계산이 아닙니다.</p></div></section>
+ </div>
+</main>
+<script type="module" src="/src/lighting/lab.js"></script></body></html>

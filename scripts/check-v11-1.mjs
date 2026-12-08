@@ -1,0 +1,16 @@
+import {strict as assert} from 'node:assert';
+import {readFile} from 'node:fs/promises';
+const read=f=>readFile(new URL('../'+f,import.meta.url),'utf8');
+const [html,css,js,renderer]=await Promise.all(['index.html','styles/main.css','src/main.js','src/core/renderer.js'].map(read));
+assert.match(css,/#landing \.pendant-head\{[^}]*width:230px;height:58px/);
+assert.match(css,/#landing \.pendant-light-cone\{[^}]*clip-path:none/);
+assert.match(css,/#landing\.is-lit \.switch-hint\{opacity:0\}/);
+assert.ok(!js.includes("'조명 켜짐'"),'no redundant ON hint');
+assert.ok(js.includes("$('.hero-pendant'),[{translate:'0 0',opacity:1},{translate:'0 -165px',opacity:0}]"));
+assert.ok(js.includes("$('.hero-wording'),[{translate:'0 0',opacity:1},{translate:'0 92px',opacity:0}]"));
+assert.ok(js.includes("$('.switch-zone-inner'),[{translate:'0 0',opacity:1},{translate:'-160px 0',opacity:0}]"));
+assert.ok(js.includes("translate:'52px 0'"),'right-origin content');
+assert.match(js,/background:test\?undefined:\[(?:\.188,\.2,\.188|\.3137,\.302,\.29),1\]/);
+assert.match(renderer,/opts\.background\|\|/);
+assert.ok(html.includes('id="enter-space"') && html.includes('id="scene-canvas"'));
+console.log('OK V11.1 — wide dome, distinct intro directions, stationary backdrop, no redundant status, studio charcoal option');

@@ -1,0 +1,13 @@
+import {writeFileSync} from 'node:fs';
+import {CATALOG} from '../src/lighting/catalog.js';
+import {makeLamp} from '../src/lighting/models.js';
+import {lampMeshes} from '../src/lighting/shapes.js';
+import {createCube} from '../src/geometry/cube.js';
+import {createRoundedBox} from '../src/geometry/rounded.js';
+import {createSphere} from '../src/geometry/sphere.js';
+import {createCylinder} from '../src/geometry/cylinder.js';
+import {modelMatrix} from '../src/core/math.js';
+const meshes={cube:createCube(),round:createRoundedBox(),sphere:createSphere(),cylinder:createCylinder(),...lampMeshes};
+const all={meshes:Object.fromEntries(Object.entries(meshes).map(([key,value])=>[key,Array.from(value)])),lamps:CATALOG.map(c=>({...c,parts:makeLamp(c).objects.map(o=>({...o,matrix:Array.from(modelMatrix(o.position,o.scale,o.rotation||0,o.rotX||0,o.rotZ||0))}))}))};
+const out=process.argv[2]||'/tmp/room_lamp_geometry.json';writeFileSync(out,JSON.stringify(all));
+console.log(out,Object.keys(all.meshes).length,all.lamps.length);
